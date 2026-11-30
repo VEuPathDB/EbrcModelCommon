@@ -1,15 +1,26 @@
 <gbrowseImageUrls>
 
-<!-- SchistoDB -->
+<!-- HelminthDB -->
+  <subtrackSet project="HelminthDB" name="all_gene" suffixes="_span;_gene">
+    <track>shaeEgypt</track>
+    <track>smanPuertoRico</track>
+    <track>sjapF4M4</track>
+    <track>egraG1</track>
+    <track>hconISE</track>
+    <track>celeBristolN2</track>
+  </subtrackSet>
 
-  <url project="SchistoDB" type="dna">
+  <url project="HelminthDB" type="synteny">
     <org organism="Schistosoma haematobium Egypt" abbrev="shaeEgypt"/>
+    <org organism="Schistosoma mansoni Puerto Rico" abbrev="smanPuertoRico"/>
+    <org organism="Schistosoma japonicum F4M4" abbrev="sjapF4M4"/>
+    <org organism="Echinococcus granulosus G1" abbrev="egraG1"/>
+    <org organism="Haemonchus contortus ISE/inbred ISE" abbrev="hconISE"/>
+    <org organism="Caenorhabditis elegans Bristol N2" abbrev="celeBristolN2"/>
     <track name="Gene" />
-    <track name="EST" />
-    <track name="ProtAlign" />
-    <track name="LowComplexity" />
-    <track name="TandemRepeat" />
-    <track name="BLASTX" />
+    <track name="Synteny" abbrevFirst="true">
+      <subtrack set="all_gene" />
+    </track>
   </url>
 
 
