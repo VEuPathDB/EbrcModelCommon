@@ -120,7 +120,7 @@
       <sql excludeProjects="MicrobiomeDB,ClinEpiDB">
         <![CDATA[
           WITH apollo_dataset AS (
-             SELECT distinct dd.dataset_presenter_id, 'Apollo' as in_apollo
+             SELECT distinct dd.dataset_presenter_id, 'yes' as in_apollo
              FROM apidbtuning.datasetdatasource dd
                 LEFT JOIN apidbtuning.organismattributes tn ON dd.taxon_id = tn.component_taxon_id
                 LEFT JOIN apidbtuning.ApolloID aid ON tn.organism_name = aid.organism AND aid.apolloid IS NOT NULL
