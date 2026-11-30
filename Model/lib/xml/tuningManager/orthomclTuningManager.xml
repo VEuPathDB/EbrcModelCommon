@@ -576,12 +576,12 @@ CREATE INDEX TypeAheadCounts_idx&1 ON TypeAheadCounts&1 (option_id)
                aas.aa_sequence_id,
                r.interpro_start_min as start_min,
                r.interpro_end_min as end_max
-        from dots.AASequence aas,
-             apidb.orthologGroup o,
+        from apidb.orthologGroup o,
              apidb.orthologGroupAASequence ogseq,
              apidb.interproresults r,
              apidb.organism org,
-             apidb.orthomclresource ores
+             apidb.orthomclresource ores,
+             dots.AASequence aas
              LEFT JOIN dots.translatedaafeature taf ON taf.aa_sequence_id = aas.aa_sequence_id
              LEFT JOIN dots.transcript t ON t.na_feature_id = taf.na_feature_id
              LEFT JOIN dots.genefeature gf ON gf.na_feature_id = t.parent_id
