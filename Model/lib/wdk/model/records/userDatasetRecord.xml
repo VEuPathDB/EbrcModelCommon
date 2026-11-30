@@ -74,7 +74,7 @@
 
       <attributeQueryRef ref="UserDatasetAttributes.VEuPathDBIdProject">
         <columnAttribute name="veupathdb_id" displayName="VEuPathDB ID" help="A stable, unique identifier assigned by VEuPathDB and that be used to reference or cite this dataset."/>
-	<columnAttribute name="veupathdb_project" displayName="VEuPathDB project" help="VEuPathDB component website (ex: PlasmoDB, FungiDB, ToxoDB, etc.) where the dataset was integrated."/>
+	<columnAttribute name="veupathdb_project" displayName="VEuPathDB resource" help="VEuPathDB component website (ex: PlasmoDB, FungiDB, ToxoDB, etc.) where the dataset was integrated."/>
       </attributeQueryRef>
 
       <attributeQueryRef ref="UserDatasetAttributes.OwnerInfo">

@@ -12,8 +12,8 @@ DatasetRecordClasses.DatasetReleaseNotes.primary_key			DatasetRecordClasses.Data
 DatasetRecordClasses.DatasetReleaseNotes.release_notes_id	topic_0219_synonym		DatasetRecordClasses.DatasetReleaseNotes	attribute	release_notes_id								
 
 UserDatasetRecordClasses.UserDatasetRecordClass.primary_key	topic_0219_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	primary_key					1	results		download
-UserDatasetRecordClasses.UserDatasetRecordClass.veupathdb_id			UserDatasetRecordClasses.UserDatasetRecordClass	attribute	veupathdb_id						results	record	download
-UserDatasetRecordClasses.UserDatasetRecordClass.veupathdb_project			UserDatasetRecordClasses.UserDatasetRecordClass	attribute	veupathdb_project						results	record	download
+UserDatasetRecordClasses.UserDatasetRecordClass.veupathdb_id	data_0916_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	veupathdb_id					1	results	record	download
+UserDatasetRecordClasses.UserDatasetRecordClass.veupathdb_project	data_0916_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	veupathdb_project					2	results	record	download
 
 ## UserDatasetRecordClasses.UserDatasetRecordClass.Characteristics	topic_3077_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	table	Characteristics					1	results	record	download
 UserDatasetRecordClasses.UserDatasetRecordClass.Countries	topic_3077_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	table	Countries					30		record	download
@@ -57,8 +57,8 @@ UserDatasetRecordClasses.UserDatasetRecordClass.Variables	topic_3308_synonym	Dat
 
 UserDatasetRecordClasses.UserDatasetRecordClass.is_public	topic_0219_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	is_public						results	record-internal	download
 UserDatasetRecordClasses.UserDatasetRecordClass.accessibility	topic_0219_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	accessibility						results	record	download
-UserDatasetRecordClasses.UserDatasetRecordClass.category	topic_0219_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	category						results	record	download
-UserDatasetRecordClasses.UserDatasetRecordClass.type_name			UserDatasetRecordClasses.UserDatasetRecordClass	attribute	type_name							record	
+UserDatasetRecordClasses.UserDatasetRecordClass.category	data_0916_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	category						results	record	download
+UserDatasetRecordClasses.UserDatasetRecordClass.type_name			UserDatasetRecordClasses.UserDatasetRecordClass	attribute	type_name							record-internal	
 UserDatasetRecordClasses.UserDatasetRecordClass.creation_date	topic_0219_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	creation_date						results	record	download
 UserDatasetRecordClasses.UserDatasetRecordClass.owner_name	topic_0219_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	owner_name						results	record	download
 UserDatasetRecordClasses.UserDatasetRecordClass.owner_is_veupathdb_curator	topic_0219_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	owner_is_veupathdb_curator						results		
