@@ -78,6 +78,8 @@
     <track>pmalUG01</track>
     <track>povaGH01</track>
     <track>povaCR01</track>
+    <track>povaPoc221</track>
+    <track>povaPow222</track>
   </subtrackSet>
 
   <subtrackSet project="PlasmoDB" name="human_genomic" suffixes="_span">
@@ -114,6 +116,8 @@
     <track>pmalUG01</track>
     <track>povaGH01</track>
     <track>povaCR01</track>
+    <track>povaPoc221</track>
+    <track>povaPow222</track>
   </subtrackSet>
   
   <subtrackSet project="PlasmoDB" name="rodent_gene" suffixes="_span;_gene">
@@ -258,6 +262,8 @@
     <org organism="Plasmodium malariae UG01" abbrev="pmalUG01" />
     <org organism="Plasmodium ovale curtisi GH01" abbrev="povaGH01" />
     <org organism="Plasmodium ovale wallikeri PowCR01" abbrev="povaCR01" />
+    <org organism="Plasmodium ovale curtisi Poc221" abbrev="povaPoc221" />
+    <org organism="Plasmodium ovale wallikeri Pow222" abbrev="povaPow222" />
     <org organism="Plasmodium coatneyi Hackeri" abbrev="pcoaHackeri" />
     <org organism="Plasmodium inui San Antonio 1" abbrev="pinuSanAntonio1" />
     <org organism="Plasmodium fragile strain nilgiri" abbrev="pfraNilgiri" />
@@ -300,6 +306,8 @@
     <org organism="Plasmodium malariae UG01" abbrev="pmalUG01" />
     <org organism="Plasmodium ovale curtisi GH01" abbrev="povaGH01" />
     <org organism="Plasmodium ovale wallikeri PowCR01" abbrev="povaCR01" />
+    <org organism="Plasmodium ovale curtisi Poc221" abbrev="povaPoc221" />
+    <org organism="Plasmodium ovale wallikeri Pow222" abbrev="povaPow222" />
     <org organism="Plasmodium coatneyi Hackeri" abbrev="pcoaHackeri" />
     <org organism="Plasmodium inui San Antonio 1" abbrev="pinuSanAntonio1" />
     <org organism="Plasmodium fragile strain nilgiri" abbrev="pfraNilgiri" />
@@ -518,6 +526,7 @@
     <track>cubi39726</track>
     <track>crya45019</track>
     <track>cser8845_47</track>
+    <track>cxia52996</track>
     <track>csp43IA8</track>
     <track>cspc37763</track>
     <track>ctyzUGA55</track>
@@ -544,6 +553,7 @@
     <org organism="Cryptosporidium ubiquitum isolate 39726" abbrev="cubi39726" />
     <org organism="Cryptosporidium ryanae 45019" abbrev="crya45019" />
     <org organism="Cryptosporidium serpentis 8845_47" abbrev="cser8845_47" />
+    <org organism="Cryptosporidium xiaoi 52996" abbrev="cxia52996" />
     <org organism="Cryptosporidium sp. 43IA8 isolate 43IA8" abbrev="csp43IA8" />
     <org organism="Cryptosporidium sp. chipmunk genotype I strain 37763" abbrev="cspc37763" />
     <org organism="Cryptosporidium tyzzeri isolate UGA55" abbrev="ctyzUGA55" />
@@ -1123,12 +1133,12 @@
     <org abbrev="cglaDSY562" organism="Nakaseomyces glabratus DSY562"/>
     <org abbrev="chaeB11899" organism="Candida haemulonis B11899"/>
     <org abbrev="cmetBP57" organism="Candida metapsilosis BP57"/>
-    <org abbrev="cparCDC317" organism="Candida parapsilosis CDC317"/>
+    <org abbrev="cparCDC317" organism="Lodderomyces parapsilosis CDC317"/>
     <org abbrev="cpseB12108" organism="Candida pseudohaemulonii strain B12108"/>
     <org abbrev="ctroMYA3404" organism="Candida tropicalis MYA-3404"/>
     <org abbrev="ctroMYA3404-2020" organism="Candida tropicalis MYA-3404 2020"/>
     <org abbrev="clusATCC42720" organism="Clavispora lusitaniae ATCC 42720"/>
-    <org abbrev="cfab65" organism="Cyberlindnera fabianii 65"/>
+    <org abbrev="cfab65" organism="Petasospora fabianii 65"/>
     <org abbrev="dfabCBS789" organism="Debaryomyces fabryi CBS 789"/>
     <org abbrev="dhanCBS767" organism="Debaryomyces hansenii CBS767"/>
     <org abbrev="pkudCBS573" organism="Pichia kudriavzevii strain CBS573"/>
@@ -1332,6 +1342,7 @@
     <org abbrev="sbra5110" organism="Sporothrix brasiliensis 5110"/>
     <org abbrev="cgraM1-001" organism="Colletotrichum graminicola M1.001"/>
     <org abbrev="chigIMI349063" organism="Colletotrichum higginsianum IMI 349063"/>
+    <org abbrev="cgloLc1" organism="Colletotrichum gloeosporioides Lc1"/>
     <org abbrev="vdahJR2" organism="Verticillium dahliae JR2"/>
     <org abbrev="schaIBT40293" organism="Stachybotrys chartarum IBT 40293"/>
     <track name="Gene"/>
@@ -1361,6 +1372,15 @@
     <org abbrev="fsolFSSC5MPISDFRAT0091" organism="Fusarium solani FSSC 5 MPI-SDFR-AT-0091"/>
     <org abbrev="fvan77134" organism="Fusarium vanettenii 77-13-4"/>
     <org abbrev="fver7600" organism="Fusarium verticillioides 7600"/>
+    <org abbrev="fculClass2-1B" organism="Fusarium culmorum Class2-1B"/>
+    <org abbrev="fgraCML3066" organism="Fusarium graminearum CML3066"/>
+    <org abbrev="fgraCS3005" organism="Fusarium graminearum CS3005"/>
+    <org abbrev="fgraKSU23389" organism="Fusarium graminearum KSU23389"/>
+    <org abbrev="fgraKSU23468" organism="Fusarium graminearum KSU23468"/>
+    <org abbrev="fgraKSU23473" organism="Fusarium graminearum KSU23473"/>
+    <org abbrev="fgraKSU23522" organism="Fusarium graminearum KSU23522"/>
+    <org abbrev="fpoaDAOMC252244" organism="Fusarium poae DAOMC 252244"/>
+    <org abbrev="fpseClass2-1C" organism="Fusarium pseudograminearum Class2-1C"/>
     <track name="Gene"/>
     <track abbrevFirst="true" name="Synteny">
       <subtrack set="Sordariomycetes_Fusarium"/>
@@ -1413,6 +1433,7 @@
     <org abbrev="postPC9" organism="Pleurotus ostreatus PC9"/>
     <org abbrev="scomH48" organism="Schizophyllum commune H4-8"/>
     <org abbrev="rmelRicmel1" organism="Rickenella mellea Ricmel1"/>
+    <org abbrev="rsolAG-1IA" organism="Rhizoctonia solani AG-1 IA"/>
     <track name="Gene"/>
     <track abbrevFirst="true" name="Synteny">
       <subtrack set="Agaricomycetes"/>
@@ -1457,9 +1478,12 @@
     <org abbrev = "bgrasphordeiiRACE1" organism="Blumeria hordei strain RACE1"/>
     <org abbrev = "enecEnFRAME01" organism="Erysiphe necator EnFRAME01"/>
     <org abbrev = "paphDRCT72020" organism="Podosphaera aphanis DRCT72020"/>
+    <org abbrev="pxanYZU573" organism="Podosphaera xanthii YZU573"/>
     <org abbrev = "bcinB05-10" organism="Botrytis cinerea B05.10"/>
     <org abbrev="mfruCPMC6" organism="Monilinia fructicola CPMC6"/>
     <org abbrev="sscl1980UF-70" organism="Sclerotinia sclerotiorum 1980 UF-70"/>
+    <org abbrev="rgraWAI453" organism="Rhynchosporium graminicola WAI453"/>
+    <org abbrev="rsec02CH4-6a1" organism="Rhynchosporium secalis 02CH4-6a.1"/>
     <org abbrev="pdes20631-21" organism="Pseudogymnoascus destructans 20631-21"/>
     <track name="Gene"/>
     <track abbrevFirst="true" name="Synteny">
@@ -1559,6 +1583,12 @@
     <org abbrev="ffulRace5_Kim" organism="Fulvia fulva Race5_Kim"/>
     <org abbrev="cbetCb09-40" organism="Cercospora beticola Cb09-40"/>
     <org abbrev="ckikMAFF305040" organism="Cercospora kikuchii MAFF 305040"/>
+    <org abbrev="aarbFERA675" organism="Alternaria arborescens FERA 675"/>
+    <org abbrev="abraATCC96836" organism="Alternaria brassicicola ATCC 96836"/>
+    <org abbrev="czeaSCOH1-5" organism="Cercospora zeae-maydis SCOH1-5"/>
+    <org abbrev="pter0-1" organism="Pyrenophora teres f. teres 0-1"/>
+    <org abbrev="ptriM4" organism="Pyrenophora tritici-repentis M4"/>
+    <org abbrev="rcolURUG2" organism="Ramularia collo-cygni URUG2"/>
     <track name="Gene"/>
     <track abbrevFirst="true" name="Synteny">
       <subtrack set="Dothideomycetes"/>
@@ -2197,6 +2227,7 @@
     <track>tcruYC6</track>
     <track>tcruCL</track>
     <track>tcruG</track>
+    <track>tcruDm28c2024</track>
   </subtrackSet>
 
   <subtrackSet project="TriTrypDB" name="brucei_gene" suffixes="_span;_gene">
@@ -2315,6 +2346,7 @@
     <org organism="Trypanosoma cruzi Y C6" abbrev="tcruYC6" />
     <org organism="Trypanosoma cruzi strain CL" abbrev="tcruCL" />
     <org organism="Trypanosoma cruzi strain G" abbrev="tcruG" />
+    <org organism="Trypanosoma cruzi Dm28c 2024" abbrev="tcruDm28c2024" />
     <track name="Gene" />
     <track name="Synteny" abbrevFirst="true">
       <subtrack set="cruzi_gene" />
@@ -2601,6 +2633,7 @@
   <subtrackSet project="VectorBase" name="Chelicerata" suffixes="_span;_gene">
     <track>ldelUoL-UT</track>
     <track>sscaArlian</track>
+    <track>sscaX43</track>
     <track></track>
   </subtrackSet>
 
@@ -2647,6 +2680,7 @@
     <track>iscaWikel</track>
     <track>iscaISE6</track>
     <track>iscaPalLabHiFi</track>
+    <track>iscaGuliaNuss</track>
     <track>rmicRmic-2018</track>
     <track>rsanRsan-2018</track>
   </subtrackSet>
@@ -2759,6 +2793,7 @@
   <url project="VectorBase" type="synteny">
     <org organism="Leptotrombidium deliense UoL-UT" abbrev="ldelUoL-UT" />
     <org organism="Sarcoptes scabiei Arlian" abbrev="sscaArlian" />
+    <org organism="Sarcoptes scabiei X4-3" abbrev="sscaX43" />
     <track name="Synteny" abbrevFirst="true">
       <subtrack set="Chelicerata" />
       <subtrack set="Ixodidae" />
@@ -2838,6 +2873,7 @@
     <org organism="Ixodes scapularis Wikel" abbrev="iscaWikel" />
     <org organism="Ixodes scapularis ISE6" abbrev="iscaISE6" />
     <org organism="Ixodes scapularis PalLabHiFi" abbrev="iscaPalLabHiFi" />
+    <org organism="Ixodes scapularis Gulia-Nuss" abbrev="iscaGuliaNuss" />
     <org organism="Rhipicephalus microplus Rmic-2018" abbrev="rmicRmic-2018" />
     <org organism="Rhipicephalus sanguineus Rsan-2018" abbrev="rsanRsan-2018" />
     <track name="Synteny" abbrevFirst="true">
