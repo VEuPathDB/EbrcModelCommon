@@ -139,6 +139,14 @@
                     multiPick="false" >
       <help>A Gene List dataset you have imported into your workspace, and that is installed in @PROJECT_ID@ </help>
     </flatVocabParam>
+    <flatVocabParam name="dataset_name"
+                 queryRef="datasetVQ.extDbNames"
+                 prompt="Dataset INTERNAL name"
+                 multiPick="true">
+      <help>
+        The comma delimited list of dataset names
+      </help>
+    </flatVocabParam>
 
     <flatVocabParam name="taxon"
                  queryRef="datasetVQ.taxon"

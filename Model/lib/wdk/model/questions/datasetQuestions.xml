@@ -59,6 +59,20 @@
     </question>
     -->
 
+    <!-- used by JBrowse "About track" dataset links (ApiCommonModel apiJBrowse.js datasetLinkByDatasetName) -->
+    <question name="DatasetsByDatasetNames"
+      displayName="Datasets by dataset names"
+      shortDisplayName="Search"
+      fullAnswer="true"
+      queryRef="DatasetIds.ByExternalDatabaseNames"
+      recordClassRef="DatasetRecordClasses.DatasetRecordClass"
+      noSummaryOnSingleRecord="true">
+      <attributesList sorting="category asc" />
+      <description>
+         Find datasets by their internal dataset names (used by JBrowse track links)
+      </description>
+    </question>
+
     <question name="DatasetsByReferenceName"
       displayName="Datasets used to generate a table or result"
       shortDisplayName="Reference"
