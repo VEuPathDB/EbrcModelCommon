@@ -376,7 +376,7 @@
       <!-- Publications -->
       <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
       <table name="Publications"
-             displayName="Selected Publications" includeProjects="ClinEpiDB"
+             displayName="Associated publications" includeProjects="ClinEpiDB"
              queryRef="DatasetTables.Publications">
         <columnAttribute name="dataset_id"  inReportMaker="false" internal="true"/>
         <columnAttribute name="pmid" displayName="Pubmed ID" internal="true"/>
@@ -399,9 +399,8 @@
         </linkAttribute>
       </table>
 
-      <table name="Publications"
-             excludeProjects="ClinEpiDB"
-             displayName="Associated Publications"
+      <table name="Publications" excludeProjects="ClinEpiDB"
+             displayName="Associated publications"
              queryRef="DatasetTables.Publications">
         <columnAttribute name="dataset_id"  inReportMaker="false" internal="true"/>
         <columnAttribute name="pmid"  internal="true"/>

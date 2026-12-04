@@ -42,8 +42,8 @@ UserDatasetRecordClasses.UserDatasetRecordClass.description	topic_3305_synonym		
 UserDatasetRecordClasses.UserDatasetRecordClass.disclaimer	topic_3345_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	disclaimer					5	results	record	download
 UserDatasetRecordClasses.UserDatasetRecordClass.exp_organism	topic_3305_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	attribute	exp_organism					1	results	record	download
 
-UserDatasetRecordClasses.UserDatasetRecordClass.DataSources	topic_0219_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	table	DataSources					50	results	record	download
-UserDatasetRecordClasses.UserDatasetRecordClass.Contacts	topic_0219_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	table	Contacts					60	results	record	download
+UserDatasetRecordClasses.UserDatasetRecordClass.DataSources	topic_0219_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	table	DataSources					40	results	record	download
+UserDatasetRecordClasses.UserDatasetRecordClass.Contacts	topic_0219_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	table	Contacts					20	results	record	download
 UserDatasetRecordClasses.UserDatasetRecordClass.HyperLinks	topic_3345_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	table	HyperLinks					10	results	record	download
 UserDatasetRecordClasses.UserDatasetRecordClass.LinkedDatasets	topic_3345_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	table	LinkedDatasets					20	results	record	download
 UserDatasetRecordClasses.UserDatasetRecordClass.ExploreWebsiteEDA	topic_3345_synonym		UserDatasetRecordClasses.UserDatasetRecordClass	table	ExploreWebsiteEDA					2		record	download
@@ -85,15 +85,15 @@ DatasetRecordClasses.DatasetRecordClass.GenomeAssociatedData	topic_3345_synonym	
 DatasetRecordClasses.DatasetRecordClass.ExternalDatabases	topic_3345_synonym	Link Outs	DatasetRecordClasses.DatasetRecordClass	table	ExternalDatabases							record	download
 DatasetRecordClasses.DatasetRecordClass.DownloadVersion	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	DownloadVersion					21		record	
 DatasetRecordClasses.DatasetRecordClass.DatasetAlias	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	DatasetAlias					22			download
-DatasetRecordClasses.DatasetRecordClass.Contacts	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	Contacts					22	results	record	download
+DatasetRecordClasses.DatasetRecordClass.Contacts	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	Contacts					20	results	record	download
 DatasetRecordClasses.DatasetRecordClass.Variables	topic_3308_synonym	Data context	DatasetRecordClasses.DatasetRecordClass	table	Variables						results	record	download
 DatasetRecordClasses.DatasetRecordClass.StudyCharacteristicTable	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	StudyCharacteristicTable					18	results	record	download
 DatasetRecordClasses.DatasetRecordClass.Isolates	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	Isolates						results	record	download
-DatasetRecordClasses.DatasetRecordClass.Publications	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	Publications					19	results	record	download
+DatasetRecordClasses.DatasetRecordClass.Publications	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	Publications					10	results	record	download
 DatasetRecordClasses.DatasetRecordClass.HyperLinks	topic_3315_synonym	Data identity and mapping	DatasetRecordClasses.DatasetRecordClass	table	HyperLinks						results	record	download
 DatasetRecordClasses.DatasetRecordClass.AssociatedDatasets	topic_3315_synonym	Data identity and mapping	DatasetRecordClasses.DatasetRecordClass	table	AssociatedDatasets						results	record	download
-DatasetRecordClasses.DatasetRecordClass.GenomeHistory	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	GenomeHistory						results	record	download
-DatasetRecordClasses.DatasetRecordClass.DatasetHistory	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	DatasetHistory					70	results	record	download
+DatasetRecordClasses.DatasetRecordClass.GenomeHistory	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	GenomeHistory					50	results	record	download
+DatasetRecordClasses.DatasetRecordClass.DatasetHistory	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	DatasetHistory					50	results	record	download
 DatasetRecordClasses.DatasetRecordClass.References	topic_3345_synonym		DatasetRecordClasses.DatasetRecordClass	table	References					1	results	record	download
 DatasetRecordClasses.DatasetRecordClass.Version	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	Version							record	download
 DatasetRecordClasses.DatasetRecordClass.AccessRequestStats	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	table	AccessRequestStats					23	results	record	download
@@ -108,7 +108,7 @@ DatasetRecordClasses.DatasetRecordClass.annotation_version	topic_0219_synonym	Cu
 DatasetRecordClasses.DatasetRecordClass.functional_annotation_version	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	attribute	functional_annotation_version							record-internal	
 DatasetRecordClasses.DatasetRecordClass.project_id	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	attribute	project_id						results	record	download
 DatasetRecordClasses.DatasetRecordClass.newcategory	data_0916_synonym		DatasetRecordClasses.DatasetRecordClass	attribute	newcategory					6	results	record	download
-DatasetRecordClasses.DatasetRecordClass.version	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	attribute	version					19		record	download
+DatasetRecordClasses.DatasetRecordClass.version	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	attribute	version					40		record	download
 DatasetRecordClasses.DatasetRecordClass.genecount	topic_3308_synonym	Data context	DatasetRecordClasses.DatasetRecordClass	attribute	genecount					19	results	record	download
 DatasetRecordClasses.DatasetRecordClass.dataset_id	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	attribute	dataset_id	Stable ID							download
 ##DatasetRecordClasses.DatasetRecordClass.dataset_name	topic_0219_synonym	Curation and Annotation	DatasetRecordClasses.DatasetRecordClass	attribute	dataset_name								

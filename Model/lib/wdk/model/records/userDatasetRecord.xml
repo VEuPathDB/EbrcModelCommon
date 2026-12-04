@@ -254,7 +254,7 @@
       <!-- Selected Publications -->
       <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
       <table name="Publications"
-             displayName="Associated Publications"
+             displayName="Associated publications"
              queryRef="UserDatasetTables.Publications">
         <columnAttribute name="dataset_id" inReportMaker="false" internal="true"/>
         <columnAttribute name="external_id"  internal="true"/>
@@ -427,7 +427,7 @@
       <!-- Dataset Sources -->
       <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
       <table name="DataSources"
-             displayName="External sources"
+             displayName="%%sharedDisplayName_ExtSource%%"
              queryRef="UserDatasetTables.DataSources">
         <columnAttribute name="dataset_id" inReportMaker="false" internal="true"/>
         <columnAttribute name="url" displayName="URL"/>
