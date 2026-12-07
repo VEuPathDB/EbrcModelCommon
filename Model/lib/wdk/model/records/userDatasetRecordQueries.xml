@@ -679,11 +679,11 @@
         <![CDATA[
           SELECT CONCAT('EDAUD_', dataset_id) as dataset_id, 'DOI' as identifier_type, doi as identifier_value
           FROM  @VDI_CONTROL_SCHEMA@.dataset_doi
-          WHERE doi IS NOT NULL
+          WHERE NULLIF(trim(doi), '') IS NOT NULL
           UNION ALL
           SELECT CONCAT('EDAUD_', dataset_id) as dataset_id, 'BioProject' as identifier_type, bioproject_id as identifier_value
           FROM  @VDI_CONTROL_SCHEMA@.dataset_bioproject_id
-          WHERE bioproject_id IS NOT NULL
+          WHERE NULLIF(trim(bioproject_id), '') IS NOT NULL
           ORDER BY identifier_type, identifier_value
         ]]>
       </sql>

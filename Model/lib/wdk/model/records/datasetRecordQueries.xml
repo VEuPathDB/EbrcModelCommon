@@ -464,10 +464,10 @@
           WITH allpubs AS (
             SELECT dp.dataset_presenter_id
               , CASE
-                  WHEN dp.pmid IS NULL THEN '<a href="' || dh.url ||'">' || dh.text || '</a>'
+                  WHEN NULLIF(trim(dp.pmid), '') IS NULL THEN '<a href="' || dh.url ||'">' || dh.text || '</a>'
                   ELSE '<a href="https://www.ncbi.nlm.nih.gov/pubmed/' || dp.pmid || '">' || dp.citation || '</a>'
                 END as publink
-              , dp.pmid
+              , NULLIF(trim(dp.pmid), '') AS pmid
             FROM apidbtuning.datasetPublication dp
             LEFT JOIN apidbtuning.datasethyperlink dh ON
               dp.dataset_presenter_id = dh.dataset_presenter_id
