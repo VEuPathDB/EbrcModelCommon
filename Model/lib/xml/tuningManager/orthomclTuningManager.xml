@@ -159,7 +159,7 @@ SELECT
 
     o.group_id AS group_name,
     o.ortholog_group_id,
-    o.number_of_members AS group_size,
+    COALESCE(nm.number_of_members, 0) AS group_size,
     COALESCE(cm.number_of_core_members, 0) AS number_of_core_members,
     COALESCE(pm.number_of_peripheral_members, 0) AS number_of_peripheral_members,
     CASE o.is_residual WHEN 1 THEN 'Residual'
@@ -185,6 +185,17 @@ JOIN apidb.orthologGroupAASequence ogseq
 
 JOIN apidb.orthologGroup o
   ON o.group_id = ogseq.group_id
+
+-- o.number_of_members is not reliably populated at load time (seen NULL for
+-- every group on at least one build), so group_size is computed fresh here
+-- instead of trusting that stored column -- same approach GroupAttributes
+-- already uses for its own number_of_members (see nm subquery there).
+LEFT JOIN (
+    SELECT COUNT(aa_sequence_id) AS number_of_members, group_id
+    FROM apidb.orthologGroupAASequence
+    GROUP BY group_id
+) nm
+  ON nm.group_id = o.group_id
 
 LEFT JOIN (
     SELECT COUNT(ogas.aa_sequence_id) AS number_of_core_members, ogas.group_id
