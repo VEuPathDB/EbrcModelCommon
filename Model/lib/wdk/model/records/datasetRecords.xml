@@ -531,7 +531,7 @@
 
       <table name="ExampleGraphs"
              excludeProjects="ClinEpiDB,MicrobiomeDB"
-             displayName="Example Graphs"
+             displayName="Example graphs"
              queryRef="DatasetTables.ExampleGraphs" inReportMaker="false">
         <textAttribute name="thumbnail" displayName="Preview">
           <text>

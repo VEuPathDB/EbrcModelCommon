@@ -490,7 +490,7 @@
       <!-- Explore this Dataset within this Website ==== SEARCHES -->
       <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
       <table name="ExploreWebsiteSearches"   excludeProjects='ClinEpiDB'
-             displayName="Run a Gene search on this dataset"
+             displayName="Explore this dataset"
              queryRef="UserDatasetTables.ExploreWebsiteSearches">
         <columnAttribute name="dataset_id"  internal="true"/>
         <columnAttribute name="url" internal="true"/>
