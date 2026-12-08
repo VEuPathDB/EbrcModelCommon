@@ -577,10 +577,15 @@ public class DatasetPresenterSetLoader {
 
       String citation = new String("nothing");
 
+      // Oracle stored '' as NULL; Postgres keeps it as '', which downstream SQL
+      // (e.g. "pmid IS NULL" link logic) does not expect. Store NULL instead.
+      String pmid = publication.getPubmedId();
+      if (pmid != null && pmid.trim().isEmpty()) pmid = null;
+
     try {
 	// try to get it from an existing DatasetPublication record
         // System.out.println("looking in " + config.getSchema() + " schema in database for pubmed ID " + publication.getPubmedId());
-        pubmedQuery.setString(1, publication.getPubmedId());
+        pubmedQuery.setString(1, pmid);
         ResultSet rs = pubmedQuery.executeQuery();
         rs.next();
         citation = rs.getString(1);
@@ -595,7 +600,7 @@ public class DatasetPresenterSetLoader {
     }
 
     insertStmt.setString(1, datasetPresenterId);
-    insertStmt.setString(2, publication.getPubmedId());
+    insertStmt.setString(2, pmid);
     insertStmt.setString(3, citation);
 
     try {
