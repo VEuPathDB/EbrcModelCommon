@@ -191,9 +191,9 @@
       </attributeQueryRef>
 
       <attributeQueryRef ref="GenomeDatasetAttributes.LatestVersion" excludeProjects="MicrobiomeDB,ClinEpiDB">
-        <columnAttribute name="genome_version" displayName="Genome Version"/>
-        <columnAttribute name="annotation_version" displayName="Annotation Version"/>
-        <columnAttribute name="functional_annotation_version" displayName="Functional Annotation Version"/>
+        <columnAttribute name="genome_version"/>
+        <columnAttribute name="annotation_version"/>
+        <columnAttribute name="functional_annotation_version"/>
       </attributeQueryRef>
 
       <attributeQueryRef ref="GenomeDatasetAttributes.genecounts" excludeProjects="MicrobiomeDB,ClinEpiDB">
@@ -317,7 +317,7 @@
       <!-- Contacts -->
       <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
       <table name="Contacts"
-             displayName="Principal Investigator and Collaborators"
+             displayName="Principal investigator and collaborators"
              queryRef="DatasetTables.Contacts">
         <columnAttribute name="dataset_id"  inReportMaker="false" internal="true"/>
         <columnAttribute name="dataset_name"  inReportMaker="false" internal="true"/>
@@ -498,7 +498,7 @@
       <!-- Dataset History -->
       <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
       <table name="DatasetHistory" excludeProjects="MicrobiomeDB,ClinEpiDB"
-             displayName="Dataset Release History"
+             displayName="Dataset release history"
              queryRef="DatasetTables.DatasetHistory">
         <columnAttribute name="dataset_id"  inReportMaker="false" internal="true"/>
         <columnAttribute name="build" displayName="VEuPathDB Build"/>
@@ -574,7 +574,7 @@
       <!-- Genome History -->
       <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
       <table name="GenomeHistory" excludeProjects="MicrobiomeDB,ClinEpiDB"
-             displayName="Genome Release History"
+             displayName="Genome release history"
              queryRef="GenomeDatasetTables.GenomeHistory">
         <description includeProjects="VectorBase"><![CDATA[<i>
                 On September 2019, VectorBase and EuPathDB merged into VEuPathDB. Starting with the VEuPathDB Build 47 release in Apr 2020, VectorBase and VEuPathDB share the same Build/Release numeric system. Before Apr 2020 the Release column reflects the legacy VectorBase nomenclature, e.g. VB-2016-06 (VectorBase June 2016 release). 
@@ -612,7 +612,7 @@
       <!-- Version   -->
       <!--++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
       <table name="Version"
-             displayName="Provider's Version"
+             displayName="Provider's version"
              excludeProjects="MicrobiomeDB,ClinEpiDB"
              queryRef="GenomeDatasetTables.Version">
         <columnAttribute name="dataset_name"  inReportMaker="false" internal="true"/>
