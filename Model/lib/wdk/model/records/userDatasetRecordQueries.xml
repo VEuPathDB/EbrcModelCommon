@@ -267,17 +267,33 @@
       <column name="ref_genome_filename"/>
       <sql>
         <![CDATA[
-           SELECT CONCAT('EDAUD_', d.dataset_id) as dataset_id, ref_organism, ref_genome_filename, ref_organism_formatted
-           FROM @VDI_CONTROL_SCHEMA@.dataset d
-           LEFT JOIN
-            (SELECT dataset_id, organism_name as ref_organism,
-                split_part(dd.identifier, '_', 2) as ref_genome_filename,
-                '<i>' || split_part(organism_name, ' ', 1) || ' ' || split_part(organism_name, ' ', 2) || '</i>' || 
-                   SUBSTRING(organism_name FROM LENGTH(split_part(organism_name, ' ', 1) || ' ' || split_part(organism_name, ' ', 2)) + 1) as ref_organism_formatted
-            FROM @VDI_CONTROL_SCHEMA@.dataset_dependency dd,
-                  apidbtuning.organismattributes org
-            WHERE substring(identifier FROM '^[A-Za-z]+-\d+_(.+)_Genome') = org.name_for_filenames
-           ) prim on d.dataset_id = prim.dataset_id
+SELECT concat('EDAUD_', d.dataset_id)                                AS dataset_id,
+       string_agg(o.organism_name,          ', ' ORDER BY o.organism_name) AS ref_organism,
+       string_agg(o.name_for_filenames,     ', ' ORDER BY o.organism_name) AS ref_genome_filename,
+       string_agg(o.ref_organism_formatted, ', ' ORDER BY o.organism_name) AS ref_organism_formatted
+FROM @VDI_CONTROL_SCHEMA@.dataset d
+LEFT JOIN (
+    -- some datatypes use the dataset_dependency for ref organisms
+    SELECT dd.dataset_id::text AS ds_id,
+           org.organism_name,
+           org.name_for_filenames,
+           concat('<i>', org.species, '</i> ', org.strain) AS ref_organism_formatted
+    FROM @VDI_CONTROL_SCHEMA@.dataset_dependency dd
+    JOIN apidbtuning.organismattributes org
+      ON substring(dd.identifier FROM '^[A-Za-z]+-\d+_(.+)_Genome') = org.name_for_filenames
+
+    UNION
+
+    -- some instead infer orgs from the ids in the dataset (can have more than one org per dataset)
+    SELECT iio.user_dataset_id::text,
+           org.organism_name,
+           org.name_for_filenames,
+           concat('<i>', org.species, '</i> ', org.strain)
+    FROM @VDI_DATASETS_SCHEMA@.ud_IdInferredOrganisms iio
+    JOIN apidbtuning.organismattributes org
+      ON org.internal_abbrev = iio.org_abbrev
+) o ON o.ds_id = d.dataset_id::text
+GROUP BY d.dataset_id
         ]]>
       </sql>
     </sqlQuery>
