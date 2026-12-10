@@ -350,7 +350,13 @@ WHERE aas.taxon_id IN (
 
     <sql>
       <![CDATA[
-        create index SeqAttrs_lowerFullId&1 ON SequenceAttributes&1 (lower(full_id))
+        create unique index SeqAttrs_lowerFullId&1 ON SequenceAttributes&1 (lower(full_id))
+      ]]>
+    </sql>
+
+    <sql>
+      <![CDATA[
+        create unique index SeqAttrs_lowerSourceId_idx&1 ON SequenceAttributes&1 (lower(source_id))
       ]]>
     </sql>
 
